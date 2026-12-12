@@ -64,10 +64,10 @@ CDN: [UNPKG](https://unpkg.com/s-offline/dist/) | [jsDelivr](https://cdn.jsdeliv
 
 ```bash
 # install dependencies
-$ npm ci
+$ pnpm install
 
 # package the library
-$ npm run build
+$ pnpm run build
 ```
 
 ## Usage

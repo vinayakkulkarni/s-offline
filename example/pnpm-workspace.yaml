@@ -1,0 +1,6 @@
+# The example pins nothing of its own; the estate standard is "latest", with no
+# self-made cool-off window, so pnpm's default 24h supply-chain delay is off.
+minimumReleaseAge: 0
+
+allowBuilds:
+  esbuild: true

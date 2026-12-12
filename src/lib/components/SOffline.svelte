@@ -5,8 +5,9 @@
   const dispatch = createEventDispatcher();
   // props
   export let pingUrl = 'https://google.com';
-  // reactive variables - computed + data
-  $: isOnline = navigator.onLine || false;
+  // state
+  let isOnline =
+    typeof navigator !== 'undefined' ? navigator.onLine || false : false;
   // methods
   const updateOnlineStatus = () => {
     const p = new Ping();

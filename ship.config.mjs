@@ -1,4 +1,4 @@
 export default {
-  installCommand: () => 'npm i --prefer-offline --no-audit',
-  beforePublish: () => 'npm run prepublishOnly',
+  installCommand: () => 'pnpm i --prefer-offline --no-audit',
+  beforePublish: () => 'pnpm run prepublishOnly',
 };

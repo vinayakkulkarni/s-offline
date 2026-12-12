@@ -1,0 +1,9 @@
+# The estate standard is "latest means the actual latest on the registry",
+# with no self-made cool-off window, so the default 24h supply-chain delay is
+# disabled here.
+minimumReleaseAge: 0
+
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: true
+  sass: true

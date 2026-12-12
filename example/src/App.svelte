@@ -1,6 +1,6 @@
 <script lang="ts">
   import { SOffline } from 's-offline';
-  const handleNetworkChange = (status) => {
+  const handleNetworkChange = (status: CustomEvent<{ online: boolean }>) => {
     console.log('event details: ', status.detail.online);
   };
 </script>
