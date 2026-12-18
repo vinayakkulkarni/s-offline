@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.3
-        version: 7.3.3(svelte@5.60.2)(vite@8.4.2)
+        version: 7.3.3(svelte@5.60.2)(vite@8.4.3)
       svelte:
         specifier: ^5.60.2
         version: 5.60.2
@@ -24,8 +24,8 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
-        specifier: ^8.4.2
-        version: 8.4.2
+        specifier: ^8.4.3
+        version: 8.4.3
 
 packages:
 
@@ -379,8 +379,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -514,12 +514,12 @@ snapshots:
 
   '@sveltejs/load-config@0.2.4': {}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.2)':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.3)':
     dependencies:
       obug: 3.0.0
       svelte: 5.60.2
-      vite: 8.4.2
-      vitefu: 1.1.4(vite@8.4.2)
+      vite: 8.4.3
+      vitefu: 1.1.4(vite@8.4.3)
 
   '@types/estree@1.0.11': {}
 
@@ -702,7 +702,7 @@ snapshots:
 
   typescript@6.0.3: {}
 
-  vite@8.4.2:
+  vite@8.4.3:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -713,8 +713,8 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitefu@1.1.4(vite@8.4.2):
+  vitefu@1.1.4(vite@8.4.3):
     optionalDependencies:
-      vite: 8.4.2
+      vite: 8.4.3
 
   zimmerframe@1.1.5: {}
